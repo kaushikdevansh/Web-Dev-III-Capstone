@@ -1,4 +1,4 @@
-const API_BASE = 'https://showtime-backend-8fzy.onrender.com';
+const API_BASE = 'https://showtime-backend-5f2y.onrender.com';
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const GRADS = { movie: '#6a11cb,#2575fc', concert: '#f84464,#ff9a44', theatre: '#11998e,#38ef7d', sports: '#f7971e,#ffd200', comedy: '#fc466b,#3f5efb' };
